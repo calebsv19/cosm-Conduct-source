@@ -1,0 +1,82 @@
+{
+  "schema": "structural_sim_spatial_model_v1",
+  "profile": "frame_3d",
+  "coordinate_system": "right_handed_z_up_meters",
+  "length_unit": "m",
+  "gravity_m_s2": [
+    0,
+    0,
+    0
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "b",
+      "xyz_m": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "mat",
+      "youngs_modulus_pa": 200000000000.0,
+      "shear_modulus_pa": 80000000000.0,
+      "poisson_ratio": 0.25,
+      "density_kg_m3": 7800,
+      "allowable_tension_pa": 250000000.0,
+      "allowable_compression_pa": 250000000.0,
+      "allowable_shear_pa": 145000000.0
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec",
+      "area_m2": 0.0001,
+      "iy_m4": 8.333333333333334e-10,
+      "iz_m4": 8.333333333333334e-10,
+      "torsion_j_m4": 1.406e-09,
+      "extreme_y_m": 0.005,
+      "extreme_z_m": 0.005,
+      "shear_area_y_m2": 6.666666666666667e-05,
+      "shear_area_z_m2": 6.666666666666667e-05,
+      "torsion_modulus_m3": 2.08e-07
+    }
+  ],
+  "members": [
+    {
+      "id": "beam",
+      "node_a": "a",
+      "node_b": "b",
+      "material": "mat",
+      "section": "sec",
+      "local_y_hint": [
+        0,
+        1,
+        0
+      ],
+      "release_a": 0,
+      "release_b": 0,
+      "deflection_limit_m": 0.01
+    }
+  ],
+  "panels": [],
+  "supports": [
+    {
+      "id": "anchor",
+      "node": "a",
+      "dof_mask": 63
+    }
+  ],
+  "loads": [],
+  "connections": []
+}

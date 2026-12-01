@@ -1,0 +1,15 @@
+Conduct
+Copyright (c) 2026 Caleb S. V.
+
+Conduct's first-party source is distributed under the Apache License, Version
+2.0. See LICENSE. The exact bundled core_thermal source slice has its own
+LICENSE, NOTICE, and provenance manifest under third_party/core_thermal.
+
+The source build uses separately obtained public fabriC and Kinetic revisions
+listed in SOURCE.json. Preserve their upstream licenses and notices. fabriC
+contains cJSON, copyright (c) 2009-2017 Dave Gamble and contributors, under
+the MIT License, and separately licensed font files. See the pinned
+fabriC NOTICE and asset license files for their terms.
+
+SDL2, SDL2_ttf, Vulkan, MoltenVK, and the Khronos validation layer are
+separate native dependencies with their respective upstream terms.

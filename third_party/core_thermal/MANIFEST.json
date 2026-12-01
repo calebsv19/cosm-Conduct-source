@@ -1,0 +1,22 @@
+{
+  "conduct_release_commit": "44e0b00dc8567626fbe70634d0b604ee52df0cb0",
+  "files": {
+    "VERSION": "027a61167f091a427fa7844dcac0c5141bafbcbdcadc7e04a93578147ab956f2",
+    "include/core_thermal.h": "39022a78f53acd86b2c7d9bd3ef7fc77e21d07fac2240a4a42b0837926bd4f20",
+    "include/core_thermal_material.h": "a32ffb8f56aad17f93bc03ff00b85e8a89ace7eeb6a4e29ed8a25657f0f52739",
+    "include/core_thermal_material_rod.h": "06668af01675643dad54b3f9d8ef1814d6a321dc2db64c9ef0ec5f719fcdffac",
+    "include/core_thermal_physical.h": "6a3f3a5e75d34eed10a81555d886d1858fea80efad9a72a3cf04fda8953230cd",
+    "include/core_thermal_rod.h": "14450260dddbde435b2b8a04328a08e46843c8e3f34bd9ff9c0f1cd2eee3f2f1",
+    "src/core_thermal.c": "4fe8823d7aabd4a06816c4c208024a5ac04fae36ca08548617e1d14c6ff5a0bc",
+    "src/core_thermal_material.c": "040da4eff9964a7d9bd0b9406c84209e9b2f1b81cfddf3dae7bfe1edd554045d",
+    "src/core_thermal_material_rod.c": "8600521408516eb4900e52700fa031a825dcc5e3ae9d6102fe6b891ac10b5424",
+    "src/core_thermal_rod.c": "ce4c5d94f6881ef609606da02d357ae5db8ea20f588d43357f73d90911e9d08e"
+  },
+  "frozen_input_archive_sha256": "71d0850a52df31b3b973d29f00e439dee41ea11a1910c147c2313ea820e95167",
+  "legal_files": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "007740eac7c11a8b83ef521828718100120bfb9c63b951988da18072bdd5f7cb"
+  },
+  "license": "Apache-2.0",
+  "version": "0.3.4"
+}

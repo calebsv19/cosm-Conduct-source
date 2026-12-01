@@ -1,0 +1,4 @@
+thermal-material-rod-v1 2 1 1 100 temperature 400 temperature 300
+0.5 250 450 2 4 1 1 350 0 0
+0.5 250 450 2 4 1 1 350 0 1
+right_contact 0

@@ -1,0 +1,98 @@
+{
+  "schema": "thermal-inert-receiver-fixture-v1",
+  "meaning": "Illustrative matched-support inputs, not calibrated wall physics",
+  "comparison_gas_support": {
+    "face_lo_m": [
+      0.375,
+      0.375,
+      0.375
+    ],
+    "face_hi_m": [
+      0.625,
+      0.625,
+      0.375
+    ],
+    "outward_normal": [
+      0,
+      0,
+      -1
+    ],
+    "area_m2": 0.0625,
+    "depth_m": 0.03125,
+    "rho_cp_j_m3_k": 1206,
+    "capacity_j_k": 2.35546875,
+    "reference_k": 300,
+    "h_w_m2_k": 10,
+    "temporary_face_capacity_j_k": 100,
+    "owner": "PhysicsSim/host; not evaluated by Thermal receiver"
+  },
+  "legacy_ts5_mismatch": {
+    "depth_m": 0.25,
+    "rho_cp_j_m3_k": 64,
+    "gas_capacity_j_k": 1,
+    "h_w_m2_k": 16,
+    "solid_cell_capacity_j_k": [
+      1,
+      1
+    ]
+  },
+  "solid_profiles": {
+    "single": {
+      "cells": 1,
+      "width_m": [
+        0.01
+      ],
+      "cv_j_m3_k": [
+        160000
+      ],
+      "conductivity_w_m_k": [
+        0.16
+      ],
+      "capacity_j_k": [
+        100
+      ]
+    },
+    "rod2": {
+      "cells": 2,
+      "width_m": [
+        0.005,
+        0.005
+      ],
+      "cv_j_m3_k": [
+        160000,
+        160000
+      ],
+      "conductivity_w_m_k": [
+        0.16,
+        0.16
+      ],
+      "capacity_j_k": [
+        50,
+        50
+      ],
+      "internal_conductance_w_k": 2
+    }
+  },
+  "units": {
+    "temperature": "K",
+    "enthalpy": "J above material reference",
+    "received_q": "J signed positive into solid",
+    "geometry": "m",
+    "area": "m^2"
+  },
+  "limits": "1..2 insulated constant-law cells, lower Z face to cell 0; no gas law,feedback,nonlinear wall,joint restart",
+  "qualification_controls": {
+    "gas_hot_k": 320,
+    "gas_cold_k": 300,
+    "solid_initial_k": [
+      310,
+      310
+    ],
+    "zero_solid_initial_k": [
+      310,
+      320
+    ],
+    "reference_k": 300,
+    "meaning": "Separate admitted controls; do not substitute for the still-refused 300 K weak-heating case"
+  }
+}

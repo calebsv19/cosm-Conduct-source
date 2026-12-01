@@ -1,0 +1,22 @@
+{
+  "schema": "thermal-heated-member-v1",
+  "name": "Electrically heated member: free / restrained",
+  "electrical_manifest_path": "heated_member_heat.json",
+  "electrical_manifest_sha256": "92d4738b20f65f7ddf55507fa5ab37da9a3be6892b4dffafadfdd0e6daa8fa31",
+  "structural_template_path": "heated_member_model.json",
+  "structural_template_sha256": "52305930473e1a259341499daee692c9cff9cf1829e70cba70fe3af7d0574b42",
+  "stress_free_temperature_k": 293.15,
+  "expansion_per_k": 1.2e-05,
+  "samples": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    47,
+    72,
+    73,
+    100
+  ],
+  "magnification": 1000
+}
